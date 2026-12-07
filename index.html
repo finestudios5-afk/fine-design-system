@@ -34,7 +34,7 @@
       <div class="hero-art">
         <img src="Perfil.png" alt="Monograma F preto, de cortes diagonais, sobre verde-lima texturizado" width="1080" height="1080" fetchpriority="high">
       </div>
-      <div class="hero-foot"><span>IDENTIDADE VISUAL E DIGITAL</span><span>FINE COMMUNITY &nbsp; / &nbsp; V1.0</span></div>
+      <div class="hero-foot"><span>IDENTIDADE VISUAL E DIGITAL</span><span>FINE COMMUNITY &nbsp; / &nbsp; V1.1</span></div>
     </section>
 
     <section id="marca" class="chapter wrap">
@@ -64,6 +64,10 @@
         <div class="swatch"><div class="paint white"></div><strong>Branco quente</strong><button type="button" class="copy" data-copy="#F5F5EE" aria-label="Copiar cor Branco quente">#F5F5EE <span aria-hidden="true">↗</span></button></div>
         <div class="swatch"><div class="paint gray"></div><strong>Cinza</strong><button type="button" class="copy" data-copy="#A7AC9F" aria-label="Copiar cor Cinza">#A7AC9F <span aria-hidden="true">↗</span></button></div>
       </div>
+      <div class="gradient-grid">
+        <div><div class="gradient-sample gradient-accent"></div><strong>Lima tonal</strong><p>Para destaques e capas com texto preto.</p></div>
+        <div><div class="gradient-sample gradient-dark"></div><strong>Grafite tonal</strong><p>Para superfícies amplas com texto claro.</p></div>
+      </div>
       <div class="type-sheet">
         <h3>Tipografia</h3>
         <div class="type-row"><div><strong>Títulos</strong><small>Bahnschrift ou Arial · 700<br>Abertura fluida · 56–152 px<br>Seções · 40–80 px<br>Subtítulos · 24 px</small></div><p class="type-demo">Design em prática.</p></div>
@@ -78,6 +82,9 @@
 
     <section id="componentes" class="chapter wrap">
       <header class="section-head"><p class="eyebrow">03 / Interface</p><h2>Componentes</h2><p>Priorize uma ação por contexto. Os exemplos abaixo mostram como aplicar as cores, o espaçamento e os estados em uma interface.</p></header>
+      <nav class="section-links" aria-label="Catálogo de componentes">
+        <a href="#formularios">Formulários</a><a href="#icones">Ícones</a><a href="#estados">Estados</a><a href="#navegacao">Navegação e dados</a>
+      </nav>
       <div class="component-grid">
         <article class="panel">
           <h3>Botões</h3><p>Use um verbo que descreva a ação. Reserve o preenchimento lima para a ação principal.</p>
@@ -97,6 +104,108 @@
           <div class="feedback error"><strong>Envio incompleto</strong><span>Preencha o nome do projeto para continuar.</span></div>
         </article>
       </div>
+      <div class="catalog-group" id="formularios">
+        <h3>Formulários e seleção</h3>
+        <p class="catalog-intro">Use caixas para escolhas múltiplas, opções de rádio para uma escolha exclusiva e interruptores para preferências aplicadas imediatamente.</p>
+        <div class="component-grid">
+          <form id="project-form" class="panel demo-form" novalidate>
+            <h4>Validação de campos</h4>
+            <div><label for="project-title">Título do projeto <span class="required">*</span></label>
+              <input id="project-title" name="title" required autocomplete="off" aria-describedby="title-help title-error">
+              <small id="title-help">Use pelo menos 3 caracteres.</small>
+              <small id="title-error" class="error field-error" hidden>Informe um título com pelo menos 3 caracteres.</small>
+            </div>
+            <div><label for="project-category">Categoria</label><select id="project-category" name="category"><option value="">Selecione uma categoria</option><option>Identidade visual</option><option>Interface</option><option>Direção de arte</option></select></div>
+            <div><label for="project-summary">Resumo</label><textarea id="project-summary" rows="3" placeholder="Conte o que você desenvolveu"></textarea></div>
+            <div class="button-row"><button class="button" type="submit">Validar formulário</button><button class="button secondary" type="reset">Limpar</button></div>
+            <p class="form-result" role="status"></p>
+          </form>
+          <div class="panel selection-demo">
+            <fieldset><legend>Caixas de seleção</legend>
+              <label class="choice"><input type="checkbox" checked> Identidade visual</label>
+              <label class="choice"><input type="checkbox"> Design de interface</label>
+              <label class="choice"><input type="checkbox" disabled> Opção indisponível</label>
+            </fieldset>
+            <fieldset><legend>Opção única</legend>
+              <label class="choice"><input type="radio" name="visibility" checked> Público</label>
+              <label class="choice"><input type="radio" name="visibility"> Somente membros</label>
+            </fieldset>
+            <fieldset><legend>Preferências</legend><label class="choice"><input class="switch" type="checkbox" role="switch" checked> Receber atualizações</label></fieldset>
+            <div><label for="locked-field">Campo desabilitado</label><input id="locked-field" value="Fine Community" disabled></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="catalog-group" id="icones">
+        <h3>Biblioteca de ícones</h3>
+        <p class="catalog-intro">Grade de 24 px e traço de 2 px. Clique em um ícone para copiar seu SVG. Dê um nome acessível aos botões que usam apenas ícone.</p>
+        <div id="icon-grid" class="icon-grid" aria-label="Ícones copiáveis"></div>
+      </div>
+
+      <div class="catalog-group" id="estados">
+        <h3>Feedback e sobreposições</h3>
+        <p class="catalog-intro">Use mensagens locais para erros que precisam de correção. Reserve o diálogo para decisões que interrompem o fluxo.</p>
+        <div class="component-grid">
+          <article class="panel">
+            <h4>Alertas e indicadores</h4>
+            <div class="feedback info"><strong>Informação</strong><span>A prévia está disponível para revisão.</span></div>
+            <div class="feedback warning"><strong>Atenção</strong><span>Revise as imagens antes de publicar.</span></div>
+            <div class="feedback success"><strong>Sucesso</strong><span>Seu rascunho foi salvo.</span></div>
+            <div class="feedback error"><strong>Erro</strong><span>Não foi possível salvar. Confira a conexão e tente novamente.</span></div>
+            <div class="badge-row"><span class="tag">Rascunho</span><span class="tag success">Publicado</span><span class="tag warning">Em revisão</span><span class="tag error">Com erro</span></div>
+          </article>
+          <article class="panel">
+            <h4>Diálogo, toast e dica</h4>
+            <div class="button-row"><button type="button" class="button secondary" data-dialog="archive-dialog">Abrir confirmação</button><button type="button" class="button secondary" data-demo="Link copiado no exemplo.">Exibir toast</button></div>
+            <div class="tip-wrap"><button type="button" class="icon-action" aria-label="Dica sobre rascunhos" aria-describedby="draft-tip" data-tooltip aria-expanded="false">?</button><span id="draft-tip" class="tooltip" role="tooltip">Rascunhos aparecem apenas para quem os criou.</span></div>
+            <dialog id="archive-dialog" aria-labelledby="archive-title" aria-describedby="archive-description">
+              <h4 id="archive-title">Arquivar o exemplo?</h4><p id="archive-description">O projeto sairia da lista principal e poderia ser restaurado depois.</p>
+              <form method="dialog" class="button-row"><button class="button secondary" value="cancel" autofocus>Cancelar</button><button class="button" value="archive">Arquivar exemplo</button></form>
+            </dialog>
+          </article>
+          <article class="panel">
+            <h4>Estado vazio</h4><div class="empty-demo"><strong>Nenhum projeto encontrado</strong><p>Crie um projeto para começar a montar sua coleção.</p><a class="button secondary" href="#formularios">Ver formulário</a></div>
+          </article>
+          <article class="panel">
+            <h4>Carregamento e progresso</h4>
+            <div class="busy-example"><span class="spinner" aria-hidden="true"></span><span>Preparando a prévia…</span></div>
+            <div class="skeleton" aria-hidden="true"><span></span><span></span></div>
+            <label for="progress-demo">Envio de arquivos · 65%</label><progress id="progress-demo" value="65" max="100">65%</progress>
+          </article>
+        </div>
+      </div>
+
+      <div class="catalog-group" id="navegacao">
+        <h3>Navegação e dados</h3>
+        <p class="catalog-intro">Mostre onde a pessoa está, mantenha ações previsíveis e use tabelas para comparar informações.</p>
+        <div class="component-grid">
+          <article class="panel">
+            <h4>Localização e abas</h4>
+            <nav class="breadcrumbs" aria-label="Localização no guia"><a href="#inicio">Início</a><span aria-hidden="true">/</span><a href="#componentes">Componentes</a><span aria-hidden="true">/</span><span aria-current="location">Navegação</span></nav>
+            <div class="tabs" role="tablist" aria-label="Visões de projetos"><button type="button" role="tab" id="tab-recent" aria-selected="true" aria-controls="view-recent" tabindex="0">Recentes</button><button type="button" role="tab" id="tab-saved" aria-selected="false" aria-controls="view-saved" tabindex="-1">Salvos</button></div>
+            <div class="tab-panel" role="tabpanel" id="view-recent" aria-labelledby="tab-recent" tabindex="0">Identidade Fine · atualizada hoje</div>
+            <div class="tab-panel" role="tabpanel" id="view-saved" aria-labelledby="tab-saved" tabindex="0" hidden>Direção de arte · salva na coleção</div>
+          </article>
+          <article class="panel">
+            <h4>Menu e acordeão</h4>
+            <details class="disclosure"><summary>Ações do projeto</summary><div><button type="button" class="button secondary" data-demo="Prévia do rascunho aberta no exemplo.">Abrir prévia</button></div></details>
+            <details class="disclosure"><summary>Como funciona a revisão?</summary><p>Compartilhe um rascunho e indique quais partes precisam de comentários.</p></details>
+            <details class="disclosure"><summary>Qual arquivo devo usar?</summary><p>Use SVG para a assinatura vetorial e PNG para a arte texturizada.</p></details>
+          </article>
+          <article class="panel table-panel">
+            <h4>Busca, tabela e paginação</h4>
+            <label for="project-search">Buscar projetos nas duas páginas</label><input id="project-search" type="search" placeholder="Busque pelo nome ou estado">
+            <div class="table-frame"><table><caption class="sr-only">Projetos de exemplo</caption><thead><tr><th scope="col">Projeto</th><th scope="col">Categoria</th><th scope="col">Estado</th></tr></thead><tbody id="project-rows">
+              <tr data-page="1"><th scope="row">Identidade Fine</th><td>Marca</td><td><span class="tag success">Publicado</span></td></tr>
+              <tr data-page="1"><th scope="row">Biblioteca digital</th><td>Interface</td><td><span class="tag warning">Em revisão</span></td></tr>
+              <tr data-page="2" hidden><th scope="row">Campanha da comunidade</th><td>Direção de arte</td><td><span class="tag">Rascunho</span></td></tr>
+              <tr data-page="2" hidden><th scope="row">Guia de publicação</th><td>Conteúdo</td><td><span class="tag success">Publicado</span></td></tr>
+            </tbody></table></div>
+            <p class="table-status" id="table-status" role="status"></p>
+            <nav class="pagination" aria-label="Páginas da tabela"><button type="button" data-page-button="1" aria-label="Página 1" aria-current="page">1</button><button type="button" data-page-button="2" aria-label="Página 2">2</button></nav>
+          </article>
+        </div>
+      </div>
       <div class="notes">
         <div><h3>Ícones e navegação</h3><p>Use uma família de ícones com traço consistente, na grade de 24 px. Inclua um nome acessível nos controles com ícone e indique a página ativa com texto ou sublinhado.</p></div>
         <div><h3>Voz e tom</h3><p>Escreva em português direto e próximo. Prefira instruções concretas como “Adicione uma imagem ao projeto” e confirme o que aconteceu depois de cada ação.</p></div>
@@ -111,7 +220,12 @@
         <a class="resource" href="Bem%20vindos.png" download>Banner original · PNG <span aria-hidden="true">↓</span></a>
         <a class="resource" href="tokens.css" download>Tokens reutilizáveis · CSS <span aria-hidden="true">↓</span></a>
         <a class="resource" href="tokens.json" download>Tokens de design · JSON <span aria-hidden="true">↓</span></a>
+        <a class="resource" href="styles.css" download>Estilos dos componentes · CSS <span aria-hidden="true">↓</span></a>
+        <a class="resource" href="guide.js" download>Interações e ícones · JS <span aria-hidden="true">↓</span></a>
       </div>
+      <details class="disclosure token-example"><summary>Copiar um exemplo de componente</summary><pre><code id="button-snippet">&lt;link rel="stylesheet" href="tokens.css"&gt;
+&lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;button type="button" class="button"&gt;Publicar projeto&lt;/button&gt;</code></pre><button type="button" class="button secondary" data-copy-source="button-snippet">Copiar HTML</button></details>
       <p class="reference">Referência de organização do guia. <a href="https://eddie-facialacademy.github.io/facial-academy-design-system/">Facial Academy Design System ↗</a></p>
     </section>
   </main>
