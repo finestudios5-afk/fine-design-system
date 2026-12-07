@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guia de identidade visual e componentes da Fine Community.">
+  <meta name="theme-color" content="#080908">
+  <title>Fine Design System</title>
+  <link rel="icon" href="Perfil.png">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="guide.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio" aria-label="Fine, início"><img src="assets/fine-lima.svg" alt="" width="80" height="19"></a>
+      <nav aria-label="Seções do guia">
+        <a href="#marca">Marca</a><a href="#fundamentos">Fundamentos</a><a href="#componentes">Componentes</a><a href="#recursos">Recursos</a>
+      </nav>
+      <a class="head-download" href="tokens.css" download>Baixar CSS <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section id="inicio" class="hero wrap" aria-labelledby="titulo">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="signal"></span> Fine Community / Guia de marca</p>
+        <h1 id="titulo">Design<br><em>System.</em></h1>
+        <p class="lead">Identidade visual, fundamentos e componentes da Fine Community.</p>
+        <a class="button" href="#marca">Explorar a marca <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-art">
+        <img src="Perfil.png" alt="Monograma F preto, de cortes diagonais, sobre verde-lima texturizado" width="1080" height="1080" fetchpriority="high">
+      </div>
+      <div class="hero-foot"><span>IDENTIDADE VISUAL E DIGITAL</span><span>FINE COMMUNITY &nbsp; / &nbsp; V1.0</span></div>
+    </section>
+
+    <section id="marca" class="chapter wrap">
+      <header class="section-head"><p class="eyebrow">01 / Identidade</p><h2>Marca e imagem</h2><p>Use a assinatura Fine quando houver espaço para o nome completo. Reserve o F para avatares, ícones e outros formatos quadrados.</p></header>
+      <div class="logo-grid">
+        <div><div class="logo-panel"><img src="assets/fine-lima.svg" alt="Fine em verde-lima sobre preto"></div><a class="resource" href="assets/fine-lima.svg" download>Assinatura lima <span aria-hidden="true">↓</span></a></div>
+        <div><div class="logo-panel lime"><img src="assets/fine-preto.svg" alt="Fine em preto sobre verde-lima"></div><a class="resource" href="assets/fine-preto.svg" download>Assinatura preta <span aria-hidden="true">↓</span></a></div>
+        <div><div class="logo-panel graphite"><img src="assets/fine-branco.svg" alt="Fine em branco sobre grafite"></div><a class="resource" href="assets/fine-branco.svg" download>Assinatura clara <span aria-hidden="true">↓</span></a></div>
+      </div>
+      <div class="notes">
+        <div><h3>Área de proteção</h3><p>Deixe pelo menos ¼ da altura da assinatura livre em todos os lados. Preserve os cortes e as proporções originais.</p></div>
+        <div><h3>Redução digital</h3><p>Use a assinatura a partir de 96 px de largura. Para o monograma, use 32 px como ponto de partida e confira a leitura no tamanho final.</p></div>
+      </div>
+      <div class="image-guide">
+        <h3>Direção de arte</h3>
+        <p>O banner original combina volume escultórico, luz verde e fundo escuro. Em novas peças, concentre textura e brilho na imagem e mantenha as áreas de texto sobre fundos sólidos. Use os cortes diagonais do F como referência para enquadrar detalhes.</p>
+        <img src="Bem vindos.png" alt="Banner original da Fine Community com escultura acinzentada, luz ácida e assinatura verde" width="1920" height="600" loading="lazy">
+      </div>
+    </section>
+
+    <section id="fundamentos" class="chapter wrap">
+      <header class="section-head"><p class="eyebrow">02 / Fundamentos</p><h2>Cor, tipo e espaço</h2><p>O lima conduz o olhar. O preto e o grafite sustentam a composição, e o branco quente mantém a leitura em textos longos.</p></header>
+      <div class="palette" aria-label="Paleta de cores">
+        <div class="swatch"><div class="paint lime"></div><strong>Lima</strong><button type="button" class="copy" data-copy="#CEF60A" aria-label="Copiar cor Lima">#CEF60A <span aria-hidden="true">↗</span></button></div>
+        <div class="swatch"><div class="paint black"></div><strong>Preto</strong><button type="button" class="copy" data-copy="#080908" aria-label="Copiar cor Preto">#080908 <span aria-hidden="true">↗</span></button></div>
+        <div class="swatch"><div class="paint graphite"></div><strong>Grafite</strong><button type="button" class="copy" data-copy="#171A16" aria-label="Copiar cor Grafite">#171A16 <span aria-hidden="true">↗</span></button></div>
+        <div class="swatch"><div class="paint white"></div><strong>Branco quente</strong><button type="button" class="copy" data-copy="#F5F5EE" aria-label="Copiar cor Branco quente">#F5F5EE <span aria-hidden="true">↗</span></button></div>
+        <div class="swatch"><div class="paint gray"></div><strong>Cinza</strong><button type="button" class="copy" data-copy="#A7AC9F" aria-label="Copiar cor Cinza">#A7AC9F <span aria-hidden="true">↗</span></button></div>
+      </div>
+      <div class="type-sheet">
+        <h3>Tipografia</h3>
+        <div class="type-row"><div><strong>Títulos</strong><small>Bahnschrift ou Arial · 700<br>Abertura fluida · 56–152 px<br>Seções · 40–80 px<br>Subtítulos · 24 px</small></div><p class="type-demo">Design em prática.</p></div>
+        <div class="type-row"><div><strong>Texto</strong><small>Fonte de sistema · 16 / 25,6 px</small></div><p>Compartilhe seu processo com a comunidade.</p></div>
+        <div class="type-row"><div><strong>Rótulos e códigos</strong><small>Consolas ou monoespaçada · 13 / 20,8 px</small></div><p class="mono">FINE / COMUNIDADE</p></div>
+      </div>
+      <div class="notes">
+        <div><h3>Ritmo e composição</h3><p>Escala em múltiplos de 4 px, com 8–16 px entre itens relacionados, 24–32 px dentro de painéis e 64–96 px entre grupos. A grade usa até 12 colunas no desktop e 4 no celular.</p></div>
+        <div><h3>Contraste e foco</h3><p>Use preto no botão lima (16:1) e branco quente no fundo preto (18,2:1). Para textos corridos, mantenha pelo menos 4,5:1. Preserve o anel de foco, rótulos visíveis e áreas de toque de 44 px.</p></div>
+      </div>
+    </section>
+
+    <section id="componentes" class="chapter wrap">
+      <header class="section-head"><p class="eyebrow">03 / Interface</p><h2>Componentes</h2><p>Priorize uma ação por contexto. Os exemplos abaixo mostram como aplicar as cores, o espaçamento e os estados em uma interface.</p></header>
+      <div class="component-grid">
+        <article class="panel">
+          <h3>Botões</h3><p>Use um verbo que descreva a ação. Reserve o preenchimento lima para a ação principal.</p>
+          <div class="button-row"><button class="button" type="button" data-demo="Ação primária acionada.">Publicar projeto</button><button class="button secondary" type="button" data-demo="Ação secundária acionada.">Salvar rascunho</button><button class="button" type="button" disabled>Publicar projeto</button></div>
+        </article>
+        <article class="panel">
+          <h3>Campos</h3><p>Mantenha o rótulo acima do campo. Explique como corrigir erros junto ao dado correspondente.</p>
+          <label for="projeto">Nome do projeto</label><input id="projeto" type="text" placeholder="Ex.: Identidade do estúdio" aria-describedby="ajuda-projeto"><small id="ajuda-projeto">Escolha um nome fácil de identificar.</small>
+        </article>
+        <article class="panel">
+          <h3>Cartões</h3><p>Agrupe título, resumo e próxima ação na mesma superfície.</p>
+          <div class="sample-card"><span class="tag">Projeto</span><strong>Estudo de identidade</strong><a href="#marca">Ver diretrizes da marca <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="panel">
+          <h3>Feedback</h3><p>Informe o resultado da ação em texto. Use a cor para reforçar o estado.</p>
+          <div class="feedback success"><strong>Salvo</strong><span>Seu rascunho está pronto para revisão.</span></div>
+          <div class="feedback error"><strong>Envio incompleto</strong><span>Preencha o nome do projeto para continuar.</span></div>
+        </article>
+      </div>
+      <div class="notes">
+        <div><h3>Ícones e navegação</h3><p>Use uma família de ícones com traço consistente, na grade de 24 px. Inclua um nome acessível nos controles com ícone e indique a página ativa com texto ou sublinhado.</p></div>
+        <div><h3>Voz e tom</h3><p>Escreva em português direto e próximo. Prefira instruções concretas como “Adicione uma imagem ao projeto” e confirme o que aconteceu depois de cada ação.</p></div>
+      </div>
+    </section>
+
+    <section id="recursos" class="chapter wrap">
+      <header class="section-head"><p class="eyebrow">04 / Arquivos</p><h2>Recursos da Fine</h2><p>Baixe os arquivos da marca e use os tokens para aplicar as mesmas decisões visuais em outros projetos.</p></header>
+      <div class="downloads">
+        <a class="resource" href="Logo%20Fine.svg" download>SVG original do Illustrator <span aria-hidden="true">↓</span></a>
+        <a class="resource" href="Perfil.png" download>Monograma original · PNG <span aria-hidden="true">↓</span></a>
+        <a class="resource" href="Bem%20vindos.png" download>Banner original · PNG <span aria-hidden="true">↓</span></a>
+        <a class="resource" href="tokens.css" download>Tokens reutilizáveis · CSS <span aria-hidden="true">↓</span></a>
+        <a class="resource" href="tokens.json" download>Tokens de design · JSON <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="reference">Referência de organização do guia. <a href="https://eddie-facialacademy.github.io/facial-academy-design-system/">Facial Academy Design System ↗</a></p>
+    </section>
+  </main>
+  <footer class="wrap footer"><img src="assets/fine-lima.svg" alt="Fine" width="80" height="19"><a href="#inicio">Voltar ao topo ↑</a></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

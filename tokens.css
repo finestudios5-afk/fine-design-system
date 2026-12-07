@@ -1,0 +1,52 @@
+:root {
+  /* Primitivos */
+  --fine-color-lime: #CEF60A;
+  --fine-color-lime-hover: #DBFF37;
+  --fine-color-lime-pressed: #B5D908;
+  --fine-color-black: #080908;
+  --fine-color-graphite: #171A16;
+  --fine-color-border: #343A30;
+  --fine-color-outline: #747A6E;
+  --fine-color-white: #F5F5EE;
+  --fine-color-gray: #A7AC9F;
+  --fine-color-success: #9BE6B1;
+  --fine-color-error: #FFA9A0;
+  --fine-font-display: Bahnschrift, Arial, sans-serif;
+  --fine-font-body: system-ui, sans-serif;
+  --fine-font-mono: Consolas, 'Courier New', monospace;
+  --fine-size-label: 0.8125rem;
+  --fine-size-body: 1rem;
+  --fine-size-lead: 1.25rem;
+  --fine-size-subheading: 1.5rem;
+  --fine-size-heading: clamp(2.5rem, 6vw, 5rem);
+  --fine-size-display: clamp(3.5rem, 9.1vw, 9.5rem);
+  --fine-space-4: 4px;
+  --fine-space-8: 8px;
+  --fine-space-12: 12px;
+  --fine-space-16: 16px;
+  --fine-space-24: 24px;
+  --fine-space-32: 32px;
+  --fine-space-48: 48px;
+  --fine-space-64: 64px;
+  --fine-space-96: 96px;
+  /* Semânticos */
+  --fine-background: var(--fine-color-black);
+  --fine-surface: var(--fine-color-graphite);
+  --fine-line: var(--fine-color-border);
+  --fine-control-border: var(--fine-color-outline);
+  --fine-text: var(--fine-color-white);
+  --fine-muted: var(--fine-color-gray);
+  --fine-accent: var(--fine-color-lime);
+  --fine-accent-hover: var(--fine-color-lime-hover);
+  --fine-accent-pressed: var(--fine-color-lime-pressed);
+  --fine-on-accent: var(--fine-color-black);
+  --fine-focus: var(--fine-color-lime);
+  --fine-status-success: var(--fine-color-success);
+  --fine-status-error: var(--fine-color-error);
+  /* Componentes */
+  --fine-button-bg: var(--fine-accent);
+  --fine-button-fg: var(--fine-on-accent);
+  --fine-button-min-height: 44px;
+  --fine-panel-padding: var(--fine-space-24);
+  --fine-radius: 4px;
+}
